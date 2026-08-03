@@ -1,8 +1,13 @@
 "use strict";
 
-var msg = 'Hola mundo';
-var hero = {
-    name: 'Ironman',
-    age: 45,
-};
-console.log(hero.age + 1);
+//funcion anonima autoinvocada para encapsular el codigo y no tener variables globales
+(() => {
+    const a = 5;
+    let b = 10;
+    function sayHello(msg) {
+        console.log(msg.toUpperCase() + ' ' + 'Stefania');
+    }
+    sayHello('Hola');
+    console.log(a + b);
+})();
+//# sourceMappingURL=app.js.map

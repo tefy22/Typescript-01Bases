@@ -1,7 +1,14 @@
-var msg : string= 'Hola mundo';
-var hero ={
-    name: 'Ironman',
-    age: 45,
-}
 
-console.log(hero.age + 1);
+//funcion anonima autoinvocada para encapsular el codigo y no tener variables globales
+(() => {
+
+    const a: number = 5;
+    let b :number = 10;
+
+    function sayHello(msg:string){
+        console.log(msg.toUpperCase() + ' ' +  'Stefania');
+    }
+
+    sayHello('Hola');
+    console.log(a + b);
+})();
