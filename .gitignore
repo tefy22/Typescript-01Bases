@@ -1,0 +1,8 @@
+#ignorar archivos de configuración de IDEs
+.idea/
+#ignorar archivos de configuración de sistemas operativos
+.DS_Store
+
+app.d.ts
+app.d.ts.map
+app.js.map
